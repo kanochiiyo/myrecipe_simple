@@ -30,9 +30,10 @@ class DetailActivity : AppCompatActivity() {
         val intent = intent
         tv_title.text = intent.getStringExtra("intent_title")
         tv_difficulty.text = intent.getStringExtra("intent_difficulty")
-        tv_prepTime.text = intent.getStringExtra("intent_prepTime")
+        val prepTimeInt = intent.getIntExtra("intent_prepTime", 0)
+        tv_prepTime.text = "$prepTimeInt menit"
         tv_description.text = intent.getStringExtra("intent_description")
-        iv_poster.setImageResource(intent.getIntExtra("intent_image", 0))
+        iv_poster.setImageResource(intent.getIntExtra("intent_poster", 0))
 
 
     }

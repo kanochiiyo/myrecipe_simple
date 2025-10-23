@@ -14,7 +14,7 @@ object RecipeDataSource {
         return listOf(
             Recipe(
                 id = 1,
-                title = "Salmon Donburi (Rice Bowl)",
+                title = "Salmon Donburi",
                 difficulty = "Sedang",
                 prepTime = 25,
                 description = "Donburi adalah hidangan nasi yang disajikan dalam mangkuk besar dengan berbagai lauk di atasnya. Recipe ini fokus pada irisan salmon segar atau matang yang ditata cantik di atas nasi dan dibumbui dengan saus sederhana.",
