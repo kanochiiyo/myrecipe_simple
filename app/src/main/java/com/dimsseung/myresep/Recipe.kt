@@ -22,7 +22,7 @@ object RecipeDataSource {
             ),
             Recipe(
                 id = 2,
-                title = "Okonomiyaki (Savory Pancake)",
+                title = "Okonomiyaki",
                 difficulty = "Mudah",
                 prepTime = 40,
                 description = "Pancake gurih dari Jepang, sering disebut 'pizza Jepang'. Terbuat dari adonan yang dicampur dengan kubis, telur, dan daging, kemudian dipanggang dan dihiasi dengan saus manis, mayones, dan serutan katsuobushi (ikan cakalang kering).",
@@ -30,7 +30,7 @@ object RecipeDataSource {
             ),
             Recipe(
                 id = 3,
-                title = "Onigiri (Rice Ball)",
+                title = "Onigiri",
                 difficulty = "Mudah",
                 prepTime = 15,
                 description = "Nasi yang dipadatkan menjadi bentuk segitiga atau bulat, sering dibungkus dengan nori (rumput laut) dan diisi dengan berbagai isian seperti tuna mayones, umeboshi (acar plum), atau salmon panggang. Camilan praktis yang sangat populer.",
@@ -38,7 +38,7 @@ object RecipeDataSource {
             ),
             Recipe(
                 id = 4,
-                title = "Ramen (Noodle Soup)",
+                title = "Ramen",
                 difficulty = "Sulit",
                 prepTime = 60,
                 description = "Mie kuah khas Jepang dengan kaldu kaya rasa (biasanya shoyu, miso, atau tonkotsu) dan berbagai topping seperti irisan chashu (babi), telur rebus, dan daun bawang. Proses memasaknya membutuhkan waktu untuk kaldu.",
@@ -46,7 +46,7 @@ object RecipeDataSource {
             ),
             Recipe(
                 id = 5,
-                title = "Sushi (Vinegared Rice)",
+                title = "Sushi",
                 difficulty = "Sedang",
                 prepTime = 50,
                 description = "Hidangan tradisional yang terdiri dari nasi cuka yang dikombinasikan dengan berbagai isian atau topping (neta) seperti makanan laut mentah atau sayuran. Recipe ini fokus pada Nigiri dan Maki Sushi dasar.",
@@ -54,15 +54,15 @@ object RecipeDataSource {
             ),
             Recipe(
                 id = 6,
-                title = "Takoyaki (Octopus Balls)",
+                title = "Takoyaki",
                 difficulty = "Sedang",
-                prepTime = 35,
+                prepTime = 35,  
                 description = "Makanan ringan berbentuk bola-bola kecil yang terbuat dari adonan tepung terigu berbasis kaldu dashi, diisi dengan potongan gurita, daun bawang, dan jahe acar, kemudian dimasak dalam cetakan khusus.",
                 posterResource = R.drawable.res_takoyaki
             ),
             Recipe(
                 id = 7,
-                title = "Tempura (Crispy Batter Fry)",
+                title = "Tempura",
                 difficulty = "Mudah",
                 prepTime = 30,
                 description = "Makanan laut atau sayuran yang dilapisi adonan tipis lalu digoreng hingga renyah. Kunci tempura yang baik terletak pada adonan yang dingin dan cepat, menciptakan tekstur ringan dan tidak berminyak.",

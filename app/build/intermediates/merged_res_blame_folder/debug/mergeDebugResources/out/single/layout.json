@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "/home/dini/.gradle/daemon/8.13/com.dimsseung.myresep.app-mergeDebugResources-51:/layout/activity_main.xml",
+        "source": "/home/dini/.gradle/daemon/8.13/com.dimsseung.myresep.app-main-54:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/home/dini/.gradle/daemon/8.13/com.dimsseung.myresep.app-mergeDebugResources-51:/layout/recipe_item.xml",
+        "source": "/home/dini/.gradle/daemon/8.13/com.dimsseung.myresep.app-main-54:/layout/recipe_item.xml"
+    },
+    {
+        "merged": "com.dimsseung.myresep.app-mergeDebugResources-51:/layout/recipe_detail.xml",
+        "source": "com.dimsseung.myresep.app-main-54:/layout/recipe_detail.xml"
+    }
+]

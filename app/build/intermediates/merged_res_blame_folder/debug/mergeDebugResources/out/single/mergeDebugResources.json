@@ -1,0 +1,114 @@
+[
+    {
+        "merged": "/home/dini/.gradle/daemon/8.13/com.dimsseung.myresep.app-debug-52:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "/home/dini/.gradle/daemon/8.13/com.dimsseung.myresep.app-main-54:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/home/dini/.gradle/daemon/8.13/com.dimsseung.myresep.app-debug-52:/xml_backup_rules.xml.flat",
+        "source": "/home/dini/.gradle/daemon/8.13/com.dimsseung.myresep.app-main-54:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "/home/dini/.gradle/daemon/8.13/com.dimsseung.myresep.app-debug-52:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "/home/dini/.gradle/daemon/8.13/com.dimsseung.myresep.app-main-54:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/home/dini/.gradle/daemon/8.13/com.dimsseung.myresep.app-debug-52:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "/home/dini/.gradle/daemon/8.13/com.dimsseung.myresep.app-main-54:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.dimsseung.myresep.app-debug-52:/layout_recipe_detail.xml.flat",
+        "source": "com.dimsseung.myresep.app-main-54:/layout/recipe_detail.xml"
+    },
+    {
+        "merged": "/home/dini/.gradle/daemon/8.13/com.dimsseung.myresep.app-debug-52:/layout_recipe_item.xml.flat",
+        "source": "/home/dini/.gradle/daemon/8.13/com.dimsseung.myresep.app-main-54:/layout/recipe_item.xml"
+    },
+    {
+        "merged": "/home/dini/.gradle/daemon/8.13/com.dimsseung.myresep.app-debug-52:/drawable_ic_launcher_background.xml.flat",
+        "source": "/home/dini/.gradle/daemon/8.13/com.dimsseung.myresep.app-main-54:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "/home/dini/.gradle/daemon/8.13/com.dimsseung.myresep.app-debug-52:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "/home/dini/.gradle/daemon/8.13/com.dimsseung.myresep.app-main-54:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "/home/dini/.gradle/daemon/8.13/com.dimsseung.myresep.app-debug-52:/drawable_res_tempura.jpg.flat",
+        "source": "/home/dini/.gradle/daemon/8.13/com.dimsseung.myresep.app-main-54:/drawable/res_tempura.jpg"
+    },
+    {
+        "merged": "/home/dini/.gradle/daemon/8.13/com.dimsseung.myresep.app-debug-52:/drawable_res_takoyaki.jpg.flat",
+        "source": "/home/dini/.gradle/daemon/8.13/com.dimsseung.myresep.app-main-54:/drawable/res_takoyaki.jpg"
+    },
+    {
+        "merged": "/home/dini/.gradle/daemon/8.13/com.dimsseung.myresep.app-debug-52:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "/home/dini/.gradle/daemon/8.13/com.dimsseung.myresep.app-main-54:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/home/dini/.gradle/daemon/8.13/com.dimsseung.myresep.app-debug-52:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "/home/dini/.gradle/daemon/8.13/com.dimsseung.myresep.app-main-54:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/home/dini/.gradle/daemon/8.13/com.dimsseung.myresep.app-debug-52:/drawable_res_onigiri.jpg.flat",
+        "source": "/home/dini/.gradle/daemon/8.13/com.dimsseung.myresep.app-main-54:/drawable/res_onigiri.jpg"
+    },
+    {
+        "merged": "/home/dini/.gradle/daemon/8.13/com.dimsseung.myresep.app-debug-52:/xml_data_extraction_rules.xml.flat",
+        "source": "/home/dini/.gradle/daemon/8.13/com.dimsseung.myresep.app-main-54:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "/home/dini/.gradle/daemon/8.13/com.dimsseung.myresep.app-debug-52:/drawable_res_ramen.jpg.flat",
+        "source": "/home/dini/.gradle/daemon/8.13/com.dimsseung.myresep.app-main-54:/drawable/res_ramen.jpg"
+    },
+    {
+        "merged": "/home/dini/.gradle/daemon/8.13/com.dimsseung.myresep.app-debug-52:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "/home/dini/.gradle/daemon/8.13/com.dimsseung.myresep.app-main-54:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "/home/dini/.gradle/daemon/8.13/com.dimsseung.myresep.app-debug-52:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "/home/dini/.gradle/daemon/8.13/com.dimsseung.myresep.app-main-54:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/home/dini/.gradle/daemon/8.13/com.dimsseung.myresep.app-debug-52:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "/home/dini/.gradle/daemon/8.13/com.dimsseung.myresep.app-main-54:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/home/dini/.gradle/daemon/8.13/com.dimsseung.myresep.app-debug-52:/drawable_res_okonomiyaki.jpg.flat",
+        "source": "/home/dini/.gradle/daemon/8.13/com.dimsseung.myresep.app-main-54:/drawable/res_okonomiyaki.jpg"
+    },
+    {
+        "merged": "/home/dini/.gradle/daemon/8.13/com.dimsseung.myresep.app-debug-52:/drawable_logo.png.flat",
+        "source": "/home/dini/.gradle/daemon/8.13/com.dimsseung.myresep.app-main-54:/drawable/logo.png"
+    },
+    {
+        "merged": "/home/dini/.gradle/daemon/8.13/com.dimsseung.myresep.app-debug-52:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "/home/dini/.gradle/daemon/8.13/com.dimsseung.myresep.app-main-54:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/home/dini/.gradle/daemon/8.13/com.dimsseung.myresep.app-debug-52:/layout_activity_main.xml.flat",
+        "source": "/home/dini/.gradle/daemon/8.13/com.dimsseung.myresep.app-main-54:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/home/dini/.gradle/daemon/8.13/com.dimsseung.myresep.app-debug-52:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "/home/dini/.gradle/daemon/8.13/com.dimsseung.myresep.app-main-54:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "/home/dini/.gradle/daemon/8.13/com.dimsseung.myresep.app-debug-52:/drawable_home_img.jpg.flat",
+        "source": "/home/dini/.gradle/daemon/8.13/com.dimsseung.myresep.app-main-54:/drawable/home_img.jpg"
+    },
+    {
+        "merged": "/home/dini/.gradle/daemon/8.13/com.dimsseung.myresep.app-debug-52:/drawable_res_donburi.jpg.flat",
+        "source": "/home/dini/.gradle/daemon/8.13/com.dimsseung.myresep.app-main-54:/drawable/res_donburi.jpg"
+    },
+    {
+        "merged": "/home/dini/.gradle/daemon/8.13/com.dimsseung.myresep.app-debug-52:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "/home/dini/.gradle/daemon/8.13/com.dimsseung.myresep.app-main-54:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/home/dini/.gradle/daemon/8.13/com.dimsseung.myresep.app-debug-52:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "/home/dini/.gradle/daemon/8.13/com.dimsseung.myresep.app-main-54:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/home/dini/.gradle/daemon/8.13/com.dimsseung.myresep.app-debug-52:/drawable_res_sushi.jpg.flat",
+        "source": "/home/dini/.gradle/daemon/8.13/com.dimsseung.myresep.app-main-54:/drawable/res_sushi.jpg"
+    }
+]
